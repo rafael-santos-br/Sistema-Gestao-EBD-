@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Projeto EBD</title>
 
     <!-- Bootstrap CSS -->
@@ -14,16 +15,43 @@
 </head>
 <body>
 
-    <div class="container mt-5">
-        <h1 class="text-primary">Sistema EBD</h1>
+    <div class="container mt-5" id="PrimeiroMenu">
 
-        <p class="lead">
-            Bem-vindo ao sistema de gestão da Escola Bíblica Dominical.
-        </p>
+        <div class="container mt-5" id="MenuFinanceiro">
+            <h1>Caixa EBD</h1>
+            <p>Saldo atual</p>
+            <h1>R$ 0,00</h1>
+        </div>
 
-        <button class="btn btn-success">
-            Acessar sistema
-        </button>
+        <div class="row" id="MenuPrincipal">
+            <div class="col" id="arrecadacao">
+                <h3>Última arrecadação</h3>
+                <h2>R$ 0,00</h2>
+            </div>
+            <div class="col" id="UltimaRetirada">
+                <h3>Última retirada</h3>
+                <h2>R$ 0,00</h2>
+            </div>
+        </div>
+
+        <div class="container" id="MenuDadosPessoais">
+            <h2>Dados pessoais</h2>
+            <p>Nome completo:</p>
+            <div>
+                <textarea name="" id=""></textarea>
+            </div>
+            <div class="row">
+                <div class="col" id="divCPF">
+                    <p>CPF:</p>
+                    <textarea name="" id=""></textarea>
+                </div>
+                <div class="col" id="DataAuteracao">
+                    <p>Data de alteração</p>
+                    <textarea name="" id="" cols="30"></textarea>
+                </div>
+            </div>        
+        </div>
+
     </div>
 
     <!-- Bootstrap JavaScript -->

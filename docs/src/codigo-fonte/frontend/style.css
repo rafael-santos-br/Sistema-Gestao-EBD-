@@ -1,0 +1,32 @@
+#MenuFinanceiro{
+    background-color: rgb(10, 77, 80);
+    display: block;
+    width: auto;
+    height: auto;    
+    border-radius: 10px;
+}
+
+#arrecadacao{
+    width: 200px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    padding: 15px;
+}
+
+#UltimaRetirada{
+    width: 250px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    padding: 20px;       
+}
+#MenuPrincipal{
+    display: flex;
+    gap: 20px;
+}
+#PrimeiroMenu{
+    gap: 10px;     
+}
