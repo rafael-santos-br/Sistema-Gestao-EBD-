@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EEBD - Login</title>
+    <title>EEBD - Acesso ao sistema</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
@@ -11,7 +11,7 @@
           integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
           crossorigin="anonymous">
 
-    <!-- CSS do projeto -->
+    <!-- CSS do projeto (sempre depois do Bootstrap) -->
     <link rel="stylesheet" href="./css/variables.css">
     <link rel="stylesheet" href="./css/layout.css">
     <link rel="stylesheet" href="./css/components.css">
@@ -19,7 +19,48 @@
 </head>
 <body>
 
-    <!-- A tela de Login entra aqui -->
+    <main class="login-page">
+        <section class="login-card" aria-labelledby="login-titulo">
+            <div class="login-logo">
+                <img src="./assets/img/logo-eebd.png"
+                     alt="EEBD - Espaço Escola Bíblica Dominical, Assembleia de Deus Ministério Betim">
+            </div>
+
+            <h1 id="login-titulo" class="login-title">Acesso ao sistema</h1>
+            <p class="login-subtitle">Entre com seu login e senha</p>
+
+            <form id="form-login" class="login-form" action="#" method="post">
+                <div class="mb-3">
+                    <label for="login-usuario" class="form-label">Login</label>
+                    <!--Depois de testar trocar o type="text" por type= "email" e autocomplete também-->
+                    <input type="text"
+                           id="login-usuario"
+                           name="login"
+                           class="form-control login-input"
+                           placeholder="Digite o login"
+                           autocomplete="username"
+                           required>
+                </div>
+
+                <div class="mb-2">
+                    <label for="login-senha" class="form-label">Senha</label>
+                    <input type="password"
+                           id="login-senha"
+                           name="senha"
+                           class="form-control login-input"
+                           placeholder="Digite a senha"
+                           autocomplete="current-password"
+                           required>
+                </div>
+
+                <div class="login-links">
+                    <a href="./pages/esqueci-senha.html" class="login-forgot">Esqueci senha</a>
+                </div>
+
+                <button type="submit" class="btn btn-login w-100">Entrar</button>
+            </form>
+        </section>
+    </main>
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"

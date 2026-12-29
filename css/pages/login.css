@@ -1,0 +1,119 @@
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-family-base);
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 480px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 48px 40px 44px;
+    box-shadow: var(--shadow-card);
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 44px;
+}
+
+.login-logo img {
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+.login-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 6px;
+}
+
+.login-subtitle {
+    font-size: 0.95rem;
+    color: var(--color-text-muted);
+    margin-bottom: 24px;
+}
+
+.login-form .form-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin-bottom: 6px;
+}
+
+.login-input {
+    padding: 12px 14px;
+    border: 1px solid var(--color-input-border);
+    border-radius: var(--radius-sm);
+    color: var(--color-text);
+    font-size: 0.95rem;
+}
+
+.login-input::placeholder {
+    color: var(--color-text-placeholder);
+}
+
+.login-input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 0.2rem rgba(var(--color-primary-rgb), 0.15);
+}
+
+.login-links {
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+.login-forgot {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.login-forgot:hover {
+    color: var(--color-primary-hover);
+    text-decoration: underline;
+}
+
+.btn-login {
+    --bs-btn-bg: var(--color-primary);
+    --bs-btn-border-color: var(--color-primary);
+    --bs-btn-color: var(--color-text-light);
+    --bs-btn-hover-bg: var(--color-primary-hover);
+    --bs-btn-hover-border-color: var(--color-primary-hover);
+    --bs-btn-hover-color: var(--color-text-light);
+    --bs-btn-active-bg: var(--color-primary-hover);
+    --bs-btn-active-border-color: var(--color-primary-hover);
+    --bs-btn-active-color: var(--color-text-light);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 13px 20px;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 36px 24px 32px;
+    }
+
+    .login-logo {
+        margin-bottom: 32px;
+    }
+
+    .login-logo img {
+        max-width: 230px;
+    }
+}

@@ -1,0 +1,25 @@
+:root {
+    /* Cores principais */
+    --color-primary: #1f3350;
+    --color-primary-hover: #16253b;
+    --color-primary-rgb: 31, 51, 80;
+    --color-accent: #c5a059;
+    /* Fundos e bordas */
+    --color-bg: #f4f6fa;
+    --color-surface: #ffffff;
+    --color-border: #e2e8f0;
+    --color-input-border: #cbd5e1;
+
+    /* Textos */
+    --color-text: #1f3350;
+    --color-text-muted: #64748b;
+    --color-text-placeholder: #94a3b8;
+    --color-text-light: #ffffff;
+
+    /* Tipografia e medidas */
+    --font-family-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --radius-sm: 10px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --shadow-card: 0 8px 24px rgba(31, 51, 80, 0.05);
+}
