@@ -2,7 +2,7 @@
     background-color: rgb(10, 77, 80);
     display: block;
     width: auto;
-    height: auto;    
+    height: auto;
     border-radius: 10px;
 }
 
@@ -21,12 +21,12 @@
     border: 1px solid black;
     border-radius: 10px;
     background-color: antiquewhite;
-    padding: 20px;       
+    padding: 20px;
 }
 #MenuPrincipal{
     display: flex;
     gap: 20px;
 }
 #PrimeiroMenu{
-    gap: 10px;     
+    gap: 10px;
 }
