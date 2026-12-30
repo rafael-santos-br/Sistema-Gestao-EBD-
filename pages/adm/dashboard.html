@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EEBD - Painel Principal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+
+    <!-- CSS do projeto (sempre depois do Bootstrap) -->
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/pages/dashboard.css">
+</head>
+<body>
+
+    <div class="app-shell">
+
+        <!-- Barra lateral (Offcanvas no celular / fixa no desktop) -->
+        <aside class="app-sidebar offcanvas-lg offcanvas-start"
+               tabindex="-1"
+               id="menuLateral"
+               aria-label="Menu principal">
+
+            <div class="offcanvas-header d-lg-none">
+                <h2 class="offcanvas-title mb-0">Menu EEBD</h2>
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="offcanvas"
+                        data-bs-target="#menuLateral"
+                        aria-label="Fechar menu"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <!-- Logo -->
+                <div class="sidebar-logo-card">
+                   <img src="../../assets/img/logo-simplificado.png"
+     alt="EEBD - Espaço Escola Bíblica Dominical">
+                </div>
+
+                <!-- Saudação (nome será preenchido via JS/Supabase depois) -->
+                <div class="sidebar-greeting-card">
+                    <p class="sidebar-greeting-title">Olá, <span id="usuario-nome">Administrador</span>!</p>
+                    <p class="sidebar-greeting-subtitle">Que bom ter você aqui.</p>
+                </div>
+
+                <p class="sidebar-section-label">Menu principal</p>
+
+                <nav class="sidebar-nav" aria-label="Navegação do sistema">
+                    <!-- Cadastros -->
+                    <div class="sidebar-card">
+                        <div class="sidebar-item-header">
+                            <svg class="sidebar-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 3.5a3 3 0 1 1-3 3 3 3 0 0 1 3-3zm0 14a7.6 7.6 0 0 1-5.8-2.7c.1-1.9 3.9-3 5.8-3s5.7 1.1 5.8 3A7.6 7.6 0 0 1 12 19.5z"/>
+                            </svg>
+                            <span>Cadastros</span>
+                        </div>
+                        <div class="sidebar-subnav">
+                            <a href="./cadastro-alunos.html" class="sidebar-sublink">Cadastrar alunos</a>
+                            <a href="./cadastro-professores.html" class="sidebar-sublink">Cadastrar professores</a>
+                        </div>
+                    </div>
+
+                    <!-- Chamadas -->
+                    <a href="../professor/chamada.html" class="sidebar-card sidebar-link-card">
+                        <div class="sidebar-item-header">
+                            <svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="5" y="4" width="14" height="17" rx="2"/>
+                                <path d="M9 2h6v4H9z"/>
+                                <path d="M9 11h6M9 15h4"/>
+                            </svg>
+                            <span>Chamadas</span>
+                        </div>
+                        <p class="sidebar-item-subtitle">Registrar presenças</p>
+                    </a>
+
+                    <!-- Turmas -->
+                    <a href="../professor/turmas.html" class="sidebar-card sidebar-link-card">
+                        <div class="sidebar-item-header">
+                            <svg class="sidebar-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <circle cx="9" cy="8" r="3"/>
+                                <path d="M3 19c0-3 2.7-5 6-5s6 2 6 5v1H3z"/>
+                                <circle cx="16.5" cy="9" r="2.3"/>
+                                <path d="M16.5 13.5c2.4 0 4.5 1.5 4.5 4V20h-4.5v-1c0-2-1-3.7-2.6-4.8a6 6 0 0 1 2.6-.7z"/>
+                            </svg>
+                            <span>Turmas</span>
+                        </div>
+                        <p class="sidebar-item-subtitle">Organizar turmas</p>
+                    </a>
+
+                    <!-- Relatório -->
+                    <a href="./relatorios.html" class="sidebar-card sidebar-link-card">
+                        <div class="sidebar-item-header">
+                            <svg class="sidebar-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <rect x="3" y="13" width="3" height="7" rx="0.6"/>
+                                <rect x="8" y="8" width="3" height="12" rx="0.6"/>
+                                <rect x="13" y="11" width="3" height="9" rx="0.6"/>
+                                <rect x="18" y="5" width="3" height="15" rx="0.6"/>
+                                <path d="M2 20h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <span>Relatório</span>
+                        </div>
+                        <p class="sidebar-item-subtitle">Consultar relatórios</p>
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Conteúdo principal -->
+        <main class="app-main">
+
+            <!-- Cabeçalho compacto apenas no celular -->
+            <div class="mobile-topbar d-lg-none">
+                <button type="button"
+                        class="btn-menu-mobile"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#menuLateral"
+                        aria-controls="menuLateral"
+                        aria-label="Abrir menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16"/>
+                    </svg>
+                </button>
+                <span class="mobile-topbar-brand">EEBD</span>
+            </div>
+
+            <div class="app-content">
+
+                <!-- Seção Financeiro / Caixa EBD -->
+                <section aria-labelledby="titulo-caixa">
+                    <div class="page-header">
+                        <div>
+                            <p class="section-eyebrow">Financeiro</p>
+                            <h1 id="titulo-caixa" class="section-title section-title-lg">Caixa EBD</h1>
+                        </div>
+                        <a href="./financeiro.html" class="btn-outline-eebd">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M11 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6"/>
+                                <path d="M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                            </svg>
+                            <span>Editar</span>
+                        </a>
+                    </div>
+
+                    <div class="caixa-saldo-card">
+                        <p class="caixa-saldo-label">Saldo atual</p>
+                        <p id="caixa-saldo" class="caixa-saldo-valor">R$ 0,00</p>
+                    </div>
+
+                    <div class="row g-3 mt-1">
+                        <div class="col-12 col-md-6">
+                            <div class="caixa-resumo-card">
+                                <div class="caixa-resumo-header">
+                                    <p class="caixa-resumo-label">Última arrecadação</p>
+                                    <span class="badge-status badge-entrada">Entrada</span>
+                                </div>
+                                <p id="ultima-arrecadacao" class="caixa-resumo-valor">R$ 0,00</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <div class="caixa-resumo-card">
+                                <div class="caixa-resumo-header">
+                                    <p class="caixa-resumo-label">Última retirada</p>
+                                    <span class="badge-status badge-saida">Saída</span>
+                                </div>
+                                <p id="ultima-retirada" class="caixa-resumo-valor">R$ 0,00</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção Frequência / Ranking de presença -->
+                <section class="ranking-section" aria-labelledby="titulo-ranking">
+                    <div class="ranking-header">
+                        <p class="section-eyebrow">Frequência</p>
+                        <h2 id="titulo-ranking" class="section-title">Ranking de presença</h2>
+                        <p class="section-subtitle">Salas com mais presença no mês</p>
+                    </div>
+
+                    <div class="row g-3" id="ranking-lista">
+                        <div class="col-12 col-md-4">
+                            <article class="ranking-card">
+                                <span class="ranking-badge ranking-badge-first">Lugar 1</span>
+                                <h3 class="ranking-sala">Sala 1</h3>
+                                <p class="ranking-professor">Professor(a): não informado</p>
+                                <div class="ranking-progress"
+                                     role="progressbar"
+                                     aria-label="Presença da Sala 1"
+                                     aria-valuenow="0"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100">
+                                    <div class="ranking-progress-bar" style="width: 0%;"></div>
+                                </div>
+                                <p class="ranking-alunos">0 alunos</p>
+                            </article>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <article class="ranking-card">
+                                <span class="ranking-badge ranking-badge-other">Lugar 2</span>
+                                <h3 class="ranking-sala">Sala 2</h3>
+                                <p class="ranking-professor">Professor(a): não informado</p>
+                                <div class="ranking-progress"
+                                     role="progressbar"
+                                     aria-label="Presença da Sala 2"
+                                     aria-valuenow="0"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100">
+                                    <div class="ranking-progress-bar" style="width: 0%;"></div>
+                                </div>
+                                <p class="ranking-alunos">0 alunos</p>
+                            </article>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <article class="ranking-card">
+                                <span class="ranking-badge ranking-badge-other">Lugar 3</span>
+                                <h3 class="ranking-sala">Sala 3</h3>
+                                <p class="ranking-professor">Professor(a): não informado</p>
+                                <div class="ranking-progress"
+                                     role="progressbar"
+                                     aria-label="Presença da Sala 3"
+                                     aria-valuenow="0"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100">
+                                    <div class="ranking-progress-bar" style="width: 0%;"></div>
+                                </div>
+                                <p class="ranking-alunos">0 alunos</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" ></script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+.section-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin: 0 0 2px;
+}
+
+.section-title {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.section-title-lg {
+    font-size: 1.9rem;
+}
+
+.section-subtitle {
+    font-size: 0.92rem;
+    color: var(--color-text-muted);
+    margin: 4px 0 0;
+}
+
+/* Botão secundário contornado (ex.: Editar) */
+.btn-outline-eebd {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-outline-eebd:hover {
+    background-color: var(--color-surface-soft);
+    border-color: var(--color-input-border);
+    color: var(--color-primary);
+}
+
+/* Card de saldo principal do Caixa EBD */
+.caixa-saldo-card {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    border-radius: var(--radius-lg);
+    padding: 26px 32px 28px;
+}
+
+.caixa-saldo-label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.78);
+    margin: 0 0 8px;
+}
+
+.caixa-saldo-valor {
+    font-size: clamp(2.15rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0;
+}
+
+/* Cards de resumo (Última arrecadação / Última retirada) */
+.caixa-resumo-card {
+    height: 100%;
+    background-color: var(--color-surface-soft);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 20px 24px;
+}
+
+.caixa-resumo-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.caixa-resumo-label {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+.caixa-resumo-valor {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Badges de status */
+.badge-status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.badge-entrada {
+    background-color: var(--color-success-bg);
+    color: var(--color-success-text);
+}
+
+.badge-saida {
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger-text);
+}
+
+@media (max-width: 575.98px) {
+    .caixa-saldo-card {
+        padding: 22px 20px 24px;
+    }
+
+    .caixa-resumo-card {
+        padding: 18px 20px;
+    }
+}

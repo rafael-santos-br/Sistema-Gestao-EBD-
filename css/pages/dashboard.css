@@ -1,0 +1,77 @@
+.page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.ranking-section {
+    margin-top: 38px;
+}
+
+.ranking-header {
+    margin-bottom: 18px;
+}
+
+.ranking-card {
+    height: 100%;
+    background-color: var(--color-surface-soft);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 20px 22px;
+}
+
+.ranking-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.ranking-badge-first {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+.ranking-badge-other {
+    background-color: #e4eaf2;
+    color: var(--color-primary);
+}
+
+.ranking-sala {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin: 0 0 6px;
+    line-height: 1.25;
+}
+
+.ranking-professor {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    margin: 0 0 16px;
+}
+
+.ranking-progress {
+    height: 8px;
+    background-color: var(--color-track);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.ranking-progress-bar {
+    height: 100%;
+    background-color: var(--color-primary);
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+.ranking-alunos {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin: 8px 0 0;
+}
