@@ -4,11 +4,16 @@
     --color-primary-hover: #16253b;
     --color-primary-rgb: 31, 51, 80;
     --color-accent: #c5a059;
+
     /* Fundos e bordas */
     --color-bg: #f4f6fa;
     --color-surface: #ffffff;
+    --color-surface-soft: #f6f8fb;
+    --color-sidebar-bg: #e9edf3;
+    --color-sidebar-pill: #f1f5f9;
     --color-border: #e2e8f0;
     --color-input-border: #cbd5e1;
+    --color-track: #dfe6ef;
 
     /* Textos */
     --color-text: #1f3350;
@@ -16,10 +21,17 @@
     --color-text-placeholder: #94a3b8;
     --color-text-light: #ffffff;
 
+    /* Status (badges de entrada e saída) */
+    --color-success-bg: #d9f2e1;
+    --color-success-text: #15803d;
+    --color-danger-bg: #fce2db;
+    --color-danger-text: #b93822;
+
     /* Tipografia e medidas */
     --font-family-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --sidebar-width: 256px;
     --radius-sm: 10px;
-    --radius-md: 12px;
-    --radius-lg: 20px;
+    --radius-md: 14px;
+    --radius-lg: 18px;
     --shadow-card: 0 8px 24px rgba(31, 51, 80, 0.05);
 }
