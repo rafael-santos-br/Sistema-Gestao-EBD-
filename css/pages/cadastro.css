@@ -1,27 +1,158 @@
-.conteudo {
-    margin-left: 250px;
-    padding: 30px;
-    position: relative;
-}
 
 .menu-lateral a:hover {
     background-color: #495057;
+    color: white;
 }
 
 #menu-lateral{
     background-color: #9ea6b1;
+    padding: 15px;
+
+    display: grid;
+    gap: 8px;
+}
+
+#menu-lateral-config {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+#menu-lateral {
+    display: grid;
+    align-content: start;
+    gap: 6px;
+
+    width: 100%;
+    padding: 10px;
+
+    background-color: #9ea6b1;
+    box-sizing: border-box;
+}
+
+#menu-lateral .container{
+    width: 100%;
+    margin: 0 !important;
+    padding: 5px;
+}
+
+#menu-lateral h6 {
+    margin-bottom: 5px;
+}
+
+#menu-lateral .btn {
+    padding: 4px 6px;
+    font-size: 13px;
+}
+
+
+#cadastros{
+    background-color: aqua;
+    border-radius: 10%;
+    padding: 8px;
+}
+
+#chamadas{
+   background-color: aqua; 
+   border-radius: 10%;
+   padding: 8px;
+}
+
+#turmas{
+   background-color: aqua;     
+   border-radius: 10%;
+   padding: 8px;
+}
+
+#relatorio{
+   background-color: aqua;     
+   border-radius: 10%;
+   padding: 8px;
+}
+
+.conteudo {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.conteudo h2 {
+    font-size: clamp(1.25rem, 2vw, 1.8rem);
+    margin-bottom: 8px;
+}
+
+.conteudo h3 {
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    margin-bottom: 8px;
+}
+
+.conteudo p {
+    margin-bottom: 12px;
+}
+
+.form-field {
+    margin-bottom: 8px;
+}
+
+.form-label {
+    margin-bottom: 3px;
+}
+
+.form-control {
+    padding: 6px 10px;
 }
 
 .logo {
-    width: 100%;
-    margin-bottom: 30px;
     text-align: center;
+    margin-bottom: 0;
 }
 
 .logo img {
     max-width: 100%;
-    max-height: 100px;
+    max-height: 55px;
     width: auto;
     height: auto;
     object-fit: contain;
+}
+
+
+.item {
+    padding: 5px;
+    border: #495057;
+    border-color: black;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#dados-pessoais {
+    gap: 8px !important;
+}
+
+.form-field {
+    margin-bottom: 8px;
+}
+
+.conteudo h2,
+.conteudo h3 {
+    margin-bottom: 10px;
+}
+
+#endereco {
+    gap: 5px;
 }
