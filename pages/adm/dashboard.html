@@ -40,7 +40,7 @@
                 <!-- Logo -->
                 <div class="sidebar-logo-card">
                    <img src="../../assets/img/logo-simplificado.png"
-     alt="EEBD - Espaço Escola Bíblica Dominical">
+                  alt="EEBD - Espaço Escola Bíblica Dominical">
                 </div>
 
                 <!-- Saudação (nome será preenchido via JS/Supabase depois) -->
@@ -108,6 +108,9 @@
                         <p class="sidebar-item-subtitle">Consultar relatórios</p>
                     </a>
                 </nav>
+                <button type="button" id="btn-sair" class="btn-outline-eebd w-100 justify-content-center mt-auto">
+    Sair
+</button>
             </div>
         </aside>
 
@@ -243,6 +246,11 @@
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" ></script>
+    
+    <!-- Supabase SDK + scripts da tela -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../../js/config/supabaseClient.js"></script>
+<script src="../../js/pages/dashboard.js"></script>
 
 </body>
 </html>
